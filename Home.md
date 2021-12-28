@@ -1,6 +1,4 @@
-Welcome to the Repo-08 wiki!
-
-Welcome to the **Automatic-Stacking-Machine-2** wiki!
+Welcome to the Repo-08  **Automatic-Stacking-Machine** wiki!
 
 
 ***
