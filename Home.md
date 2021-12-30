@@ -35,10 +35,10 @@ Welcome to the Repo-08  **Automatic-Stacking-Machine** wiki!
 
 | Sl. No. | Project/Idea | Functions/Working | Components | Mechanism/Principle | Link/Site | Team Member's Roll No. and Name  |
 |---------|--------------|-------------------|------------|---------------------|-----------|----------------------------------|
-|   1.    |              |                   |            |                     |           |                           |
-|   2.    |              |                   |            |                     |           |                          |
-|   3.    |              |                   |            |                     |           |                           |  
-|   4.    |              |                   |            |                     |           |                           | 
+|   1.    | Card stacking Machine   |stacks 13 cards per minute|Batteries, Motors, Omnidirectional wheels|To stack as many cards as fast and as accurately as possible without a single misplaced piece| -      |        Darshan 312 Team 08      |
+|   2.    |Lego Domino Machine |Stacks lego domino at equal distanceS|Batteries, Motors, RC car body|Stacks lego domino at medium rate also in a desirable patterns|-           |  Darshan 312 Team 08  |
+ 
+
 
 ***
   
