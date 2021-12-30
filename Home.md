@@ -35,10 +35,10 @@ Welcome to the Repo-08  **Automatic-Stacking-Machine** wiki!
 
 | Sl. No. | Project/Idea | Functions/Working | Components | Mechanism/Principle | Link/Site | Team Member's Roll No. and Name  |
 |---------|--------------|-------------------|------------|---------------------|-----------|----------------------------------|
-|   1.    |              |                   |            |                     |           |  Maltesh                         |
-|   2.    |              |                   |            |                     |           |  Rukmini                         |
-|   3.    |              |                   |            |                     |           |  Darshan                         |  
-|   4.    |              |                   |            |                     |           |  Nandana                         | 
+|   1.    |              |                   |            |                     |           |                           |
+|   2.    |              |                   |            |                     |           |                          |
+|   3.    |              |                   |            |                     |           |                           |  
+|   4.    |              |                   |            |                     |           |                           | 
 
 ***
   
