@@ -35,9 +35,10 @@ Welcome to the Repo-08  **Automatic-Stacking-Machine** wiki!
 
 | Sl. No. | Project/Idea | Functions/Working | Components | Mechanism/Principle | Link/Site | Team Member's Roll No. and Name  |
 |---------|--------------|-------------------|------------|---------------------|-----------|----------------------------------|
-|   1.    | Card stacking Machine   |stacks 13 cards per minute|Batteries, Motors, Omnidirectional wheels|To stack as many cards as fast and as accurately as possible without a single misplaced piece| -      |        Darshan 312 Team 08      |
-|   2.    |Lego Domino Machine |Stacks lego domino at equal distanceS|Batteries, Motors, RC car body|Stacks lego domino at medium rate also in a desirable patterns|-           |  Darshan 312 Team 08  |
-|3.| 
+|   1.    | Card stacking Machine   |stacks 13 cards per minute|Batteries, Motors, Omnidirectional wheels, conveyor belts|To stack as many cards as fast and as accurately as possible without a single misplaced piece| -      |        Darshan 312 Team 08      |
+|   2.    |Lego Domino Machine |Stacks lego domino at equal distanceS|Batteries, Motors, RC car body|Stacks lego domino at a medium rate also in a desirable patterns|-           |  Darshan 312 Team 08  |
+|3.|  cup stacking machine|Stacks 40-50 cups per five minutes |Batteries, Motors, Omnidirectional wheels, conveyor belts|To stack as many as cups as fast and as accurate as possible without a single misplaced cup| -|Rukmini 352 Team 08| 
+|4.|Plank stacking machine|collecting and stacking layers of planks on loading conveyor movable as far as the board|Batteries, Motors, Omnidirectional wheels, conveyor belts, robotic arm|Push and pop mechanism and move an end effector from place to place{robotic arm}|-|Rukmini 352 Team 08|
 
 
 
