@@ -29,7 +29,7 @@ Welcome to the Repo-08  **Automatic-Stacking-Machine** wiki!
 
 ***
 
-# PROJECT PROGRESS
+# 1. Pertinent Information Gathering
 
 ***
 
